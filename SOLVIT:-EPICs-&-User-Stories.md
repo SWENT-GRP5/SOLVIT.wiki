@@ -1,5 +1,3 @@
-# SOLVIT: EPICs & User Stories
-
 ## 1. User Registration, Authentication, Profile Management, Service Request Creation, Search, and Provider Matching
 
 ### Epic Description:
