@@ -93,11 +93,11 @@
 
 | Action                            | Command                                               |
 |------------------------------------|-------------------------------------------------------|
-| List branches                      | `git branch`, `git branch -r`, `git branch -a`        |
+| List branches (local, remote, all) | `git branch`, `git branch -r`, `git branch -a`        |
 | Create a new branch                | `git branch <branch-name>`                            |
-| Create and switch to a new branch  | `git checkout -b <branch-name>`, `git switch -c <branch-name>` |
-| Switch branches                    | `git checkout <branch-name>`, `git switch <branch-name>` |
-| Rename a branch                    | `git branch -m <new-name>`, `git branch -m <old-name> <new-name>` |
+| Create and switch to a new branch  | `git checkout -b <branch-name>`                       |
+| Switch branches                    | `git checkout <branch-name>`                          |
+| Rename a branch (current, not current)| `git branch -m <new-name>`, `git branch -m <old-name> <new-name>` |
 | Delete a branch                    | `git branch -d <branch-name>`, `git branch -D <branch-name>` |
 | Delete a remote branch             | `git push origin --delete <branch-name>`              |
 | Merge branches                     | `git merge <branch-name>`                             |
