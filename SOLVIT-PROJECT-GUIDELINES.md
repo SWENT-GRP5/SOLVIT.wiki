@@ -88,3 +88,19 @@
 5. **Experiment**: For experimental features that might not be merged.
    - `experiment/feature-name`
    - Example: `experiment/new-ui-design`
+
+### 3. Useful Git commands for working with branches
+
+| Action                            | Command                                               |
+|------------------------------------|-------------------------------------------------------|
+| List branches                      | `git branch`, `git branch -r`, `git branch -a`        |
+| Create a new branch                | `git branch <branch-name>`                            |
+| Create and switch to a new branch  | `git checkout -b <branch-name>`, `git switch -c <branch-name>` |
+| Switch branches                    | `git checkout <branch-name>`, `git switch <branch-name>` |
+| Rename a branch                    | `git branch -m <new-name>`, `git branch -m <old-name> <new-name>` |
+| Delete a branch                    | `git branch -d <branch-name>`, `git branch -D <branch-name>` |
+| Delete a remote branch             | `git push origin --delete <branch-name>`              |
+| Merge branches                     | `git merge <branch-name>`                             |
+| Rebase branches                    | `git rebase <branch-name>`                            |
+| Compare branches                   | `git diff <branch-1> <branch-2>`                      |
+| Push branch and set upstream       | `git push --set-upstream origin <branch-name>`        |
