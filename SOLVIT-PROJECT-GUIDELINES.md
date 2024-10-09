@@ -78,7 +78,7 @@
    - Example: `bugfix/123-login_crash`
 
 3. **Release Branches**: Used for preparing for a release.
-   - `release/version-number`
+   - `release/version_number`
    - Example: `release/1.0.0`
 
 4. **Chore or Documentation Updates**: For non-functional updates (e.g., documentation, CI configuration, etc.).
@@ -86,8 +86,8 @@
    - Example: `chore/update_readme`
 
 5. **Experiment**: For experimental features that might not be merged.
-   - `experiment/feature-name`
-   - Example: `experiment/new-ui-design`
+   - `experiment/feature_name`
+   - Example: `experiment/new_ui_design`
 
 ### 3. Useful Git commands for working with branches
 
