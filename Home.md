@@ -18,7 +18,7 @@ SOLVIT is a platform connecting service seekers with professionals for various t
 
 - **[Architecture Diagram](https://github.com/SWENT-GRP5/SOLVIT/wiki/Application-architecture-diagram)** : Open the diagram for an in-depth look at SOLVIT’s system design.
 
-- **[Stand-up meeting for Sprint 2](https://docs.google.com/spreadsheets/d/1qxRV31kWZ8uB0410ERzoxt8w0EESZlD5Rl2y6-6FKqw/edit?pli=1&gid=2133864012#gid=2133864012)**
+- **[Stand-up meetings for Sprint 2](https://docs.google.com/spreadsheets/d/1qxRV31kWZ8uB0410ERzoxt8w0EESZlD5Rl2y6-6FKqw/edit?pli=1&gid=2133864012#gid=2133864012)**
 
 - **[Sprint Retrospective for Sprint 2](https://docs.google.com/spreadsheets/d/1htiC9Dra56A0IWXIvWy9MP8MhG8ibBNVvoz3putBm7Y/edit?gid=2104623826#gid=2104623826)**
 
