@@ -23,4 +23,4 @@ SOLVIT is a platform connecting service seekers with professionals for various t
 
 ---
 
-Feel free to navigate the pages to dive deeper into specific topics and join us in building something impactful!
+Feel free to navigate the pages to dive deeper into specific topics !
