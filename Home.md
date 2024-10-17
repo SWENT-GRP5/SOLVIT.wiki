@@ -10,13 +10,32 @@ This wiki serves as a comprehensive guide to the SOLVIT project. Here, you’ll 
 
 SOLVIT is a platform connecting service seekers with professionals for various tasks. Whether you're interested in the app's architecture or exploring the core functionalities, this wiki has you covered.
 
-### Key Resources
+---
+
+### M1 Deliverables
+
+- **[Our Figma of the main user flows](https://www.figma.com/design/HiUOBawREC9dDet4V59FPh/MOCKUP-SOLVE-IT-(ZYAD)?node-id=0-1&node-type=canvas&t=Q2FEKW9M7Wl50KiB-0)**
+
+- **[Architecture Diagram](https://github.com/SWENT-GRP5/SOLVIT/wiki/Application-architecture-diagram)** : Open the diagram for an in-depth look at SOLVIT’s system design.
+
+- **[Stand-up meeting for Sprint 2]()**
+
+- **[Sprint Retrospective for Sprint 2]()**
+
+- **[Individual Retrospectives Yshai Dinée Baumgarten]()**
+- **[Individual Retrospectives El Hassan Jamaly]()**
+- **[Individual Retrospectives Ethan Boren]()**
+- **[Individual Retrospectives Zyad Aoutir]()**
+- **[Individual Retrospectives Riim Abkari]()**
+- **[Individual Retrospectives Manu Cristini]()**
+- **[Individual Retrospectives Achille Triomphe]()**
+
+---
+
+### Other Resources
 
 - **[EPICs and User Stories](https://github.com/SWENT-GRP5/SOLVIT/wiki/SOLVIT:-EPICs-&-User-Stories)**  
   Explore the detailed breakdown of EPICs and user stories to understand the app’s features and their implementation stages.
-
-- **[Architecture Diagram](https://github.com/SWENT-GRP5/SOLVIT/wiki/Application-architecture-diagram)**  
-   Open the diagram for an in-depth look at SOLVIT’s system design.
 
 - **[Project Guidelines for Collaborators](https://github.com/SWENT-GRP5/SOLVIT/wiki/SOLVIT-PROJECT-GUIDELINES)**  
   A set of guidelines outlining the best practices and collaboration rules for contributors to ensure smooth development.
