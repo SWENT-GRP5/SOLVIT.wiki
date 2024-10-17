@@ -22,13 +22,13 @@ SOLVIT is a platform connecting service seekers with professionals for various t
 
 - **[Sprint Retrospective for Sprint 2]()**
 
-- **[Individual Retrospectives Yshai Dinée Baumgarten]()**
-- **[Individual Retrospectives El Hassan Jamaly]()**
-- **[Individual Retrospectives Ethan Boren]()**
-- **[Individual Retrospectives Zyad Aoutir]()**
-- **[Individual Retrospectives Riim Abkari]()**
-- **[Individual Retrospectives Manu Cristini]()**
-- **[Individual Retrospectives Achille Triomphe]()**
+- **[Individual Retrospective - Yshai Dinée-Baumgarten](https://docs.google.com/spreadsheets/d/1uaSfvboBCdADzk9Kl_gE8epTJ6owby1JBuAIw7QDgHI/edit?gid=1879341638#gid=1879341638)**
+- **[Individual Retrospective - El Hassan Jamaly]()**
+- **[Individual Retrospectives - Ethan Boren]()**
+- **[Individual Retrospectives - Zyad Aoutir]()**
+- **[Individual Retrospectives - Riim Abkari]()**
+- **[Individual Retrospectives - Manu Cristini]()**
+- **[Individual Retrospectives - Achille Triomphe]()**
 
 ---
 
