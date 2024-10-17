@@ -18,7 +18,7 @@ SOLVIT is a platform connecting service seekers with professionals for various t
 - **[Architecture Diagram](https://github.com/SWENT-GRP5/SOLVIT/wiki/Application-architecture-diagram)**  
    Open the diagram for an in-depth look at SOLVIT’s system design.
 
-- **[Project Guidelines for Collaborators](https://github.com/SWENT-GRP5/SOLVIT/wiki/SOLVIT:-EPICs-&-User-Stories)**  
+- **[Project Guidelines for Collaborators](https://github.com/SWENT-GRP5/SOLVIT/wiki/SOLVIT-PROJECT-GUIDELINES)**  
   A set of guidelines outlining the best practices and collaboration rules for contributors to ensure smooth development.
 
 ---
