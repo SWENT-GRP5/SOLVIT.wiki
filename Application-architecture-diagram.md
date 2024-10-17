@@ -1,1 +1,1 @@
-[SOLVIT Architecture.pdf](https://github.com/user-attachments/files/17413762/SOLVIT.Architecture.pdf)
+![Architecture Diagram](https://drive.google.com/file/d/1wD7LqGngkZNmeL7SaKEVSTVcTd_URmzH/view?usp=sharing)
