@@ -16,7 +16,7 @@ SOLVIT is a platform connecting service seekers with professionals for various t
 
 - **[Our Figma of the main user flows](https://www.figma.com/design/HiUOBawREC9dDet4V59FPh/MOCKUP-SOLVE-IT-(ZYAD)?node-id=0-1&node-type=canvas&t=Q2FEKW9M7Wl50KiB-0)**
 
-- **[Architecture Diagram](https://github.com/SWENT-GRP5/SOLVIT/wiki/Application-architecture-diagram)** : Open the diagram for an in-depth look at SOLVIT’s system design.
+- **[Architecture Diagram](https://github.com/SWENT-GRP5/SOLVIT/wiki/Application-architecture-diagram)** : Open the diagram for an in-depth look at SOLVIT’s system 
 
 - **[Stand-up meetings for Sprint 2](https://docs.google.com/spreadsheets/d/1qxRV31kWZ8uB0410ERzoxt8w0EESZlD5Rl2y6-6FKqw/edit?pli=1&gid=2133864012#gid=2133864012)**
 
