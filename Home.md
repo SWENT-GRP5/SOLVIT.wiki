@@ -12,7 +12,7 @@ SOLVIT is a platform connecting service seekers with professionals for various t
 
 ---
 
-### M1 Deliverables
+### Deliverables
 
 - **[Our Figma of the main user flows](https://www.figma.com/design/HiUOBawREC9dDet4V59FPh/MOCKUP-SOLVE-IT-(ZYAD)?node-id=0-1&node-type=canvas&t=Q2FEKW9M7Wl50KiB-0)**
 
@@ -20,12 +20,12 @@ SOLVIT is a platform connecting service seekers with professionals for various t
 
 - **[APK](https://github.com/SWENT-GRP5/SOLVIT/actions/runs/11396575035)**: APK correctly generated in the last commit of the last PR merged to main
 
-- **[Stand-up meetings for Sprint 2](https://docs.google.com/spreadsheets/d/1qxRV31kWZ8uB0410ERzoxt8w0EESZlD5Rl2y6-6FKqw/edit?pli=1&gid=2133864012#gid=2133864012)**
+- **[Stand-up meetings](https://docs.google.com/spreadsheets/d/1qxRV31kWZ8uB0410ERzoxt8w0EESZlD5Rl2y6-6FKqw/edit?pli=1&gid=2133864012#gid=2133864012)**
 
-- **[Sprint Retrospective for Sprint 2](https://docs.google.com/spreadsheets/d/1htiC9Dra56A0IWXIvWy9MP8MhG8ibBNVvoz3putBm7Y/edit?gid=2104623826#gid=2104623826)**
+- **[Sprint Retrospectives](https://docs.google.com/spreadsheets/d/1htiC9Dra56A0IWXIvWy9MP8MhG8ibBNVvoz3putBm7Y/edit?gid=2104623826#gid=2104623826)**
 
-- **[Individual Retrospective - Yshai Dinée-Baumgarten](https://docs.google.com/spreadsheets/d/1uaSfvboBCdADzk9Kl_gE8epTJ6owby1JBuAIw7QDgHI/edit?gid=1879341638#gid=1879341638)**
-- **[Individual Retrospective - El Hassan Jamaly](https://docs.google.com/spreadsheets/d/1X3M0YssuxU6_YT_kFGfK38F0JkFqVRqlLgOiARKJV-o/edit?gid=1059602768#gid=1059602768)**
+- **[Individual Retrospectives - Yshai Dinée-Baumgarten](https://docs.google.com/spreadsheets/d/1uaSfvboBCdADzk9Kl_gE8epTJ6owby1JBuAIw7QDgHI/edit?gid=1879341638#gid=1879341638)**
+- **[Individual Retrospectives - El Hassan Jamaly](https://docs.google.com/spreadsheets/d/1X3M0YssuxU6_YT_kFGfK38F0JkFqVRqlLgOiARKJV-o/edit?gid=1059602768#gid=1059602768)**
 - **Individual Retrospectives - Ethan Boren : [Sprint 1](https://docs.google.com/spreadsheets/d/1pwZixoXRHA-id2TmST8pI6z7YyrdZJd_RoGpuEhKRas/edit?gid=1879341638#gid=1879341638), [Sprint 2](https://docs.google.com/spreadsheets/d/17QrzgaTnUnViB0UytcCYISobe_LkUxFFTmw9RN5IgPo/edit?gid=1879341638#gid=1879341638)**
 - **[Individual Retrospectives - Zyad Aoutir](https://docs.google.com/spreadsheets/d/1Fa_HKeH1B2itT2EdBnWG6plWD9GXXnOArpysQGs7oxg/edit?gid=1502273491#gid=1502273491)**
 - **[Individual Retrospectives - Rim Abkari](https://docs.google.com/spreadsheets/d/1wjdXV2mQkZahxLx-UBANvO9WsBXDadkwbSkAhxpUOPo/edit?gid=1879341638#gid=1879341638)**
