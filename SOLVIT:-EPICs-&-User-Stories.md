@@ -14,6 +14,12 @@ Implement the user registration and authentication system, allowing users (servi
 #### Create Service Request
 - **User Story**: As a service seeker, I want to post a service request so that I can find professionals to resolve my problem.
 
+#### Edit Service Request
+- **User Story**: As a service seeker, I want to edit a service request so that I can modify the details of the request.
+
+#### Delete Service Request
+- **User Story**: As a service seeker, I want to delete a service request so that it doesn't appear in my feed if I changed my mind or my problem was resolved in another way.
+
 #### Search for Service Providers
 - **User Story**: As a service seeker, I want to search for available providers so that I can compare and choose the best professional for my needs.
 
