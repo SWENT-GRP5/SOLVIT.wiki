@@ -41,12 +41,6 @@ Create a fully integrated work environment for service providers to manage their
 #### Geographic Optimization
 - **User Story**: As a provider, I want to optimize my travel routes by clustering appointments geographically so that I can maximize the number of jobs completed in a day.
 
-#### Income Prediction
-- **User Story**: As a provider, I want to predict my income based on my workload so that I can estimate potential earnings.
-
-#### New Jobs Notifications
-- **User Story**: As a provider, I want smart notifications about customer preferences or special requests to prepare for jobs in advance.
-
 #### Package Proposals
 - **User Story**: As a provider, I want to propose packages with varying prices to clients, saving time when they contact me.
 
@@ -67,6 +61,12 @@ Enable in-app communication between users and providers with real-time chat and 
 
 #### Post-Job Reviews and Ratings
 - **User Story**: As a service seeker, I want to leave a review and rating after a job is done so that I can help others choose the best provider.
+
+#### Income Prediction
+- **User Story**: As a provider, I want to predict my income based on my workload so that I can estimate potential earnings.
+
+#### New Jobs Notifications
+- **User Story**: As a provider, I want smart notifications about customer preferences or special requests to prepare for jobs in advance.
 
 #### Notifications for Service Updates
 - **User Story**: As a user, I want to receive notifications about service updates to stay informed of any changes or actions needed.
