@@ -29,7 +29,7 @@ SOLVIT is a platform connecting service seekers with professionals for various t
 - **[Individual Retrospectives - Ethan Boren](https://docs.google.com/spreadsheets/d/1pwZixoXRHA-id2TmST8pI6z7YyrdZJd_RoGpuEhKRas/edit?gid=1879341638#gid=1879341638)**
 - **[Individual Retrospectives - Zyad Aoutir](https://docs.google.com/spreadsheets/d/1Fa_HKeH1B2itT2EdBnWG6plWD9GXXnOArpysQGs7oxg/edit?gid=1502273491#gid=1502273491)**
 - **[Individual Retrospectives - Rim Abkari](https://docs.google.com/spreadsheets/d/1wjdXV2mQkZahxLx-UBANvO9WsBXDadkwbSkAhxpUOPo/edit?gid=1879341638#gid=1879341638)**
-- **[Individual Retrospectives - Manu Cristini]()**
+- **[Individual Retrospectives - Manu Cristini](https://docs.google.com/spreadsheets/d/162JLGLUq9i7V6DQKABg5YCMLxKUrJxgRW4YssOqNj6c/edit?usp=sharing)**
 - **[Individual Retrospectives - Achille Triomphe](https://docs.google.com/spreadsheets/d/1tdRo7NALlsp8UHyOwKI2OX-T_rPp_x8bIW2K2zMM4GI/edit?usp=sharing)**
 
 ---
