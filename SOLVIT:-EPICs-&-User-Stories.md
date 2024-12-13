@@ -85,9 +85,3 @@ Integrate AI functionality and other advanced features to improve user experienc
 
 #### AI-Powered Problem Classification
 - **User Story**: As a service seeker, I want the app to classify my problem from a photo so that I can get provider recommendations quickly.
-
-#### In-App Gamification
-- **User Story**: As a provider, I want to earn rewards like better search rankings for high ratings so that I’m more motivated in my work.
-
-#### In-App Payment
-- **User Story**: As a user, I want to make secure payments through the app and use escrow to ensure the provider fulfills their obligations.
