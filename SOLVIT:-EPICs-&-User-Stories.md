@@ -91,3 +91,6 @@ Integrate AI functionality and other advanced features to improve user experienc
 
 #### AI-Powered Package Generation
 - **User Story**: As a provider, I want the AI Assistant to generate package proposals so that I don't have to invent them myself and loose time.
+
+#### Maps
+- **User Story**: As a user, I want to have access to a map displaying requests or providers around me so that I can choose depending on their proximity.
