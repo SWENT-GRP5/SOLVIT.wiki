@@ -85,3 +85,6 @@ Integrate AI functionality and other advanced features to improve user experienc
 
 #### AI-Powered Problem Classification
 - **User Story**: As a service seeker, I want the app to classify my problem from a photo so that I can get provider recommendations quickly.
+
+#### AI-Powered Package Generation
+- **User Story**: As a provider, I want the AI Assistant to generate package proposals so that I don't have to invent them myself and loose time.
