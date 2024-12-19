@@ -33,7 +33,7 @@ Create a fully integrated work environment for service providers to manage their
 ### User Stories:
 
 #### Requests Dashboard
-- **User Story**: As a provider, I want to have an overview of all my ongoing jobs so that I can manage them depending on their status
+- **User Story**: As a provider, I want to have an overview of all my ongoing jobs so that I can manage them depending on their status.
 
 #### Availability Schedule
 - **User Story**: As a provider, I want an automated schedule that updates based on my bookings so I can manage my time efficiently.
