@@ -18,7 +18,7 @@ SOLVIT is a platform connecting service seekers with professionals for various t
 
 - **[Architecture Diagram](https://github.com/SWENT-GRP5/SOLVIT/wiki/Application-architecture-diagram)**: Open the diagram for an in-depth look at SOLVIT’s system 
 
-- **[APK](https://github.com/SWENT-GRP5/SOLVIT/actions/runs/12400357577)**: APK correctly generated in the last commit of the last PR merged to main
+- **[APK](https://github.com/SWENT-GRP5/SOLVIT/actions/runs/12427684546/job/34697922345)**: APK correctly generated in the last commit of the last PR merged to main
 
 - **[Stand-up meetings](https://docs.google.com/spreadsheets/d/1qxRV31kWZ8uB0410ERzoxt8w0EESZlD5Rl2y6-6FKqw/edit?pli=1&gid=2133864012#gid=2133864012)**
 
